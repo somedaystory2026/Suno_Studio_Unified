@@ -1,0 +1,28 @@
+{
+  "version": "final-3-tools",
+  "kept_tools": [
+    "다윗멜로디 AI Studio v6.2",
+    "GPT 흥행 플리 생성기 / Next.js main app",
+    "Suno Bridge Extension"
+  ],
+  "removed_duplicate_standalone_tools": [
+    "찬양트로트 확장버전 v5 standalone card",
+    "Suno Prompt Generator standalone card",
+    "Suno Trot Lyrics App standalone card",
+    "Suno Trot Mobile Offline standalone card"
+  ],
+  "integrated_into_ai_studio_v6_2": [
+    "찬양/트로트/CCM 계열 프롬프트 흐름",
+    "Suno 스타일/구조/장르 설계 흐름",
+    "트로트 가사 생성 흐름",
+    "모바일/오프라인형 트롯 아이디어"
+  ],
+  "integrated_into_playlist_maker": [
+    "YouTube 분석",
+    "흥행 플레이리스트 생성",
+    "AI 가사 생성",
+    "YouTube SEO",
+    "이미지 프롬프트",
+    "일괄 내보내기"
+  ]
+}
