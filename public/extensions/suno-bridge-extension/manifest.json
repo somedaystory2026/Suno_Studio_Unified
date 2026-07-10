@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "David Melody Suno Bridge",
-  "version": "0.2.0",
-  "description": "다윗멜로디 AI Studio에서 만든 제목/스타일/가사를 Suno v5.5 Create 화면에 사이드패널로 자동 입력합니다.",
+  "name": "suno-studio-unified",
+"version": "1.0.0",
+"description": "Suno Studio Unified Bridge",
   "icons": {
     "16": "icons/icon16.png",
     "32": "icons/icon32.png",
@@ -12,12 +12,14 @@
   "permissions": [
     "storage",
     "activeTab",
-    "sidePanel"
+    "sidePanel",
+    "tabs",
+    "scripting"
   ],
   "host_permissions": [
-    "<all_urls>",
+    "https://suno-studio-unified.vercel.app/*",
     "https://suno.com/*",
-    "*://*.suno.com/*"
+    "https://*.suno.com/*"
   ],
   "background": {
     "service_worker": "background.js",
@@ -37,26 +39,22 @@
   "content_scripts": [
     {
       "matches": [
-        "<all_urls>"
+        "https://suno-studio-unified.vercel.app/*"
       ],
       "js": [
         "content-site.js"
       ],
-      "run_at": "document_start",
-      "exclude_matches": [
-        "https://suno.com/*",
-        "*://*.suno.com/*"
-      ]
+      "run_at": "document_idle"
     },
     {
       "matches": [
         "https://suno.com/*",
-        "*://*.suno.com/*"
+        "https://*.suno.com/*"
       ],
       "js": [
         "content-suno.js"
       ],
-      "run_at": "document_end"
+      "run_at": "document_idle"
     }
   ]
 }
